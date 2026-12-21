@@ -97,4 +97,18 @@ const REPORTS = [
     },
     roasClass: "roas-5",
   },
+  {
+    file: "reports/2026-12-shopee.html",
+    platform: "shopee",
+    period: "Nov – Des 2026",
+    dateLabel: "20 Nov – 19 Des 2026",
+    created: "21 Des 2026",
+    highlights: {
+      revenue: "Rp 11,4 jt",
+      roas: "4,18x",
+      spend: "Rp 2,73 jt",
+      orders: "55",
+    },
+    roasClass: "roas-3",
+  },
 ];

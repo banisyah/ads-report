@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laporan Iklan Shopee — wearmodesti — Nov–Des 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #F5F3EE;
+    --surface:   #FDFCFA;
+    --surface2:  #F0EDE7;
+    --border:    #E2DDD6;
+    --border2:   #CEC9C0;
+    --ink:       #1C1A17;
+    --ink2:      #5C5850;
+    --ink3:      #9C968D;
+    --accent:    #C4521A;
+    --accent-l:  #F5E8DF;
+    --green:     #2A6B3C;
+    --green-l:   #E3F0E8;
+    --blue:      #1A5C9C;
+    --blue-l:    #DDE9F5;
+    --amber:     #8C5E00;
+    --amber-l:   #FDF3DC;
+    --red:       #B02020;
+    --red-l:     #FAE8E8;
+    --r:         8px;
+    --r-lg:      14px;
+    --shadow:    0 1px 3px rgba(28,26,23,.08), 0 4px 16px rgba(28,26,23,.04);
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  .header {
+    background: var(--ink);
+    color: #fff;
+    padding: 0 48px;
+    position: sticky; top: 0; z-index: 100;
+  }
+  .header-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 60px;
+  }
+  .header-brand { display: flex; align-items: center; gap: 12px; }
+  .shopee-dot {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent); display: flex; align-items: center;
+    justify-content: center; font-size: 14px; flex-shrink: 0;
+  }
+  .brand-name { font-size: 15px; font-weight: 600; letter-spacing: -.02em; color: #fff; }
+  .brand-sub  { font-size: 11px; color: rgba(255,255,255,.45); margin-top: 1px; }
+  .period-badge {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px; color: rgba(255,255,255,.55);
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.12);
+    padding: 5px 12px; border-radius: 20px;
+  }
+
+  /* LAYOUT */
+  .page { max-width: 1120px; margin: 0 auto; padding: 40px 48px 80px; }
+
+  /* SECTION */
+  .section-eyebrow {
+    font-size: 10px; font-weight: 600; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--ink3);
+    margin-bottom: 14px; margin-top: 44px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .section-eyebrow::after {
+    content: ''; flex: 1; height: 1px; background: var(--border);
+  }
+  .section-eyebrow:first-child { margin-top: 0; }
+
+  /* EXEC SUMMARY */
+  .exec-summary {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    padding: 22px 26px;
+    box-shadow: var(--shadow);
+    font-size: 14px;
+    color: var(--ink2);
+    line-height: 1.75;
+    border-left: 3px solid var(--red);
+  }
+  .exec-summary strong { color: var(--ink); }
+
+  /* KPI GRID */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    padding: 20px 22px;
+    box-shadow: var(--shadow);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .kpi-card:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(28,26,23,.1); }
+  .kpi-card.featured { background: var(--ink); border-color: var(--ink); }
+  .kpi-card.featured .kpi-label { color: rgba(255,255,255,.5); }
+  .kpi-card.featured .kpi-value { color: #fff; }
+  .kpi-card.featured .kpi-sub { color: rgba(255,255,255,.4); }
+  .kpi-label {
+    font-size: 11px; font-weight: 500; color: var(--ink3);
+    margin-bottom: 8px; letter-spacing: .01em;
+  }
+  .kpi-value {
+    font-family: 'DM Mono', monospace;
+    font-size: 26px; font-weight: 500; color: var(--ink);
+    line-height: 1; letter-spacing: -.02em;
+  }
+  .kpi-value.green  { color: var(--green); }
+  .kpi-value.amber  { color: var(--amber); }
+  .kpi-sub { font-size: 11px; color: var(--ink3); margin-top: 5px; }
+
+  /* TABLE */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    overflow-x: auto;
+    box-shadow: var(--shadow);
+  }
+  table { width: 100%; border-collapse: collapse; }
+  thead tr { background: var(--surface2); }
+  th {
+    font-size: 10px; font-weight: 600; letter-spacing: .07em;
+    text-transform: uppercase; color: var(--ink3);
+    padding: 11px 16px; text-align: left; white-space: nowrap;
+    border-bottom: 1px solid var(--border);
+  }
+  th.r, td.r { text-align: right; }
+  td {
+    padding: 14px 16px; font-size: 13px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle; color: var(--ink);
+  }
+  tr:last-child td { border-bottom: none; }
+  tbody tr:hover td { background: var(--surface2); }
+  tr.total-row td {
+    background: var(--surface2); font-weight: 600;
+    border-top: 2px solid var(--border2);
+    font-size: 13px;
+  }
+  .prod-name { font-weight: 500; line-height: 1.35; }
+  .prod-sub  { font-size: 11px; color: var(--ink3); margin-top: 2px; }
+  .mono { font-family: 'DM Mono', monospace; font-size: 12px; }
+
+  /* BADGES */
+  .badge {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 10px; font-weight: 600; letter-spacing: .03em;
+    padding: 3px 8px; border-radius: 20px; white-space: nowrap;
+  }
+  .badge-dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+  .bg-green  { background: var(--green-l); color: var(--green); }
+  .bg-ink    { background: var(--surface2); color: var(--ink2); }
+
+  /* ROAS PILL */
+  .roas {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px; font-weight: 500;
+    padding: 3px 8px; border-radius: 6px; white-space: nowrap;
+  }
+  .roas-5  { background: var(--green-l); color: var(--green); }
+  .roas-3  { background: var(--blue-l);  color: var(--blue); }
+  .roas-1  { background: var(--amber-l); color: var(--amber); }
+  .roas-0  { background: var(--red-l);   color: var(--red); }
+
+  /* ACOS BAR */
+  .acos-wrap { display: flex; align-items: center; gap: 8px; }
+  .acos-bg   { flex: 1; height: 3px; background: var(--border); border-radius: 2px; min-width: 48px; }
+  .acos-fill { height: 3px; border-radius: 2px; }
+  .acos-good { background: var(--green); }
+  .acos-ok   { background: var(--blue); }
+  .acos-warn { background: #D4891A; }
+  .acos-bad  { background: var(--red); }
+  .acos-val  { font-family: 'DM Mono', monospace; font-size: 11px; white-space: nowrap; }
+  .acos-val.bad { color: var(--red); font-weight: 500; }
+  .acos-val.warn { color: var(--amber); font-weight: 500; }
+
+  /* VOUCHER PILL */
+  .voucher-pill {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 10px; font-weight: 500;
+    background: var(--amber-l); color: var(--amber);
+    padding: 2px 7px; border-radius: 10px; margin-top: 3px;
+  }
+
+  /* ALERT TAG */
+  .alert-tag {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 10px; font-weight: 600;
+    padding: 2px 7px; border-radius: 10px; margin-top: 3px;
+    white-space: nowrap;
+  }
+  .alert-red   { background: var(--red-l); color: var(--red); }
+  .alert-amber { background: var(--amber-l); color: var(--amber); }
+  .alert-blue  { background: var(--blue-l); color: var(--blue); }
+  .alert-green { background: var(--green-l); color: var(--green); }
+
+  /* INSIGHTS */
+  .insight-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .insight-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    padding: 20px 22px;
+    box-shadow: var(--shadow);
+    border-left: 3px solid var(--border2);
+  }
+  .insight-card.green  { border-left-color: var(--green); }
+  .insight-card.amber  { border-left-color: #D4891A; }
+  .insight-card.red    { border-left-color: var(--red); }
+  .insight-card.blue   { border-left-color: var(--blue); }
+  .insight-card.full   { grid-column: 1 / -1; }
+  .insight-eyebrow {
+    font-size: 9px; font-weight: 700; letter-spacing: .1em;
+    text-transform: uppercase; margin-bottom: 5px;
+  }
+  .insight-eyebrow.good  { color: var(--green); }
+  .insight-eyebrow.warn  { color: var(--amber); }
+  .insight-eyebrow.bad   { color: var(--red); }
+  .insight-eyebrow.info  { color: var(--blue); }
+  .insight-title { font-size: 13px; font-weight: 600; margin-bottom: 6px; line-height: 1.35; }
+  .insight-body  { font-size: 12px; color: var(--ink2); line-height: 1.65; }
+  .insight-body strong { color: var(--ink); }
+
+  /* BUDGET CALLOUT */
+  .budget-callout {
+    background: var(--red-l);
+    border: 1px solid #E8B8B8;
+    border-radius: var(--r);
+    padding: 12px 16px;
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--red);
+    line-height: 1.6;
+  }
+  .budget-callout strong { color: var(--red); }
+
+  /* RECOMMENDATION */
+  .rec-list { display: flex; flex-direction: column; gap: 8px; }
+  .rec-item {
+    display: flex; gap: 14px; align-items: flex-start;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 14px 16px;
+    box-shadow: var(--shadow);
+  }
+  .rec-num {
+    width: 24px; height: 24px; border-radius: 50%;
+    background: var(--ink); color: #fff;
+    font-size: 11px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; margin-top: 1px;
+  }
+  .rec-text { font-size: 13px; color: var(--ink); line-height: 1.6; }
+  .rec-text strong { color: var(--ink); }
+
+  /* DATA NOTE */
+  .data-note {
+    background: var(--blue-l); border: 1px solid #B5CDE8;
+    border-radius: var(--r); padding: 12px 16px;
+    font-size: 12px; color: var(--blue); line-height: 1.6;
+    margin-top: 12px;
+  }
+
+  /* FOOTER */
+  .footer {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid var(--border);
+    display: flex; justify-content: space-between;
+    font-size: 11px; color: var(--ink3);
+    font-family: 'DM Mono', monospace;
+  }
+
+  @media (max-width: 768px) {
+    .page { padding: 24px 20px 60px; }
+    .header { padding: 0 20px; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .insight-grid { grid-template-columns: 1fr; }
+    .insight-card.full { grid-column: 1; }
+    .table-wrap { overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="header-brand">
+      <div class="shopee-dot">🛍</div>
+      <div>
+        <div class="brand-name">wearmodesti</div>
+        <div class="brand-sub">Laporan Kinerja Iklan · Shopee Indonesia</div>
+      </div>
+    </div>
+    <div class="period-badge">20 Nov – 19 Des 2026</div>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- RINGKASAN EKSEKUTIF -->
+  <p class="section-eyebrow">Ringkasan Eksekutif</p>
+  <div class="exec-summary">
+    Periode 20 November hingga 19 Desember 2026 mencakup <strong>5 iklan produk</strong> yang menayang (semuanya GMV Max Custom ROAS). Total belanja iklan <strong>Rp 2.727.548</strong> menghasilkan penjualan <strong>Rp 11.389.600</strong> dengan ROAS keseluruhan <strong>4,18x</strong> dan ACOS <strong>23,95%</strong>. Dibanding Okt–Nov (ROAS 5,65x, ACOS 17,70%, biaya Rp 1.997.849, penjualan Rp 11.288.450), penjualan hampir sama (+0,9%) tetapi biaya naik <strong>+36,5%</strong>, sehingga ROAS turun 1,47 poin. Dua perubahan paling signifikan: <strong>NALA ACTIVE SHORT Bergo</strong> melonjak dari 2,21x ke <strong>7,90x</strong> (ROAS terbaik periode ini), sementara <strong>Nara Prayer Set</strong> dan <strong>Laiqa Khiban</strong> sama-sama turun tajam (6,49x→3,23x dan 12,01x→5,64x) setelah biayanya naik 55–62%. Catatan penting: belanja periode ini <strong>109,1% dari budget Rp 2,5 jt</strong> — melewati batas sebesar Rp 227.548.
+  </div>
+
+  <!-- KPI -->
+  <p class="section-eyebrow">Performa Seluruh Iklan</p>
+  <div class="kpi-grid">
+    <div class="kpi-card featured">
+      <div class="kpi-label">Penjualan dari Iklan</div>
+      <div class="kpi-value">Rp 11,4 jt</div>
+      <div class="kpi-sub">Rp 11.389.600 · 5 iklan produk</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">ROAS Keseluruhan</div>
+      <div class="kpi-value">4,18x</div>
+      <div class="kpi-sub">Turun dari 5,65x (Okt–Nov)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total Biaya Iklan</div>
+      <div class="kpi-value amber">Rp 2,73 jt</div>
+      <div class="kpi-sub">109,1% dari budget Rp 2,5 jt</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Produk Terjual</div>
+      <div class="kpi-value">75 unit</div>
+      <div class="kpi-sub">Total semua iklan</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Iklan Dilihat</div>
+      <div class="kpi-value">75,8k</div>
+      <div class="kpi-sub">Tayangan semua iklan</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Jumlah Klik</div>
+      <div class="kpi-value">3,3k</div>
+      <div class="kpi-sub">Semua iklan</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Pesanan (Konversi)</div>
+      <div class="kpi-value">51</div>
+      <div class="kpi-sub">Dashboard · CPO ±Rp 53.481 (tabel iklan: 55)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Persentase Klik (CTR)</div>
+      <div class="kpi-value">4,34%</div>
+      <div class="kpi-sub">Rata-rata semua iklan</div>
+    </div>
+  </div>
+
+  <!-- TABLE -->
+  <p class="section-eyebrow">Performa per Iklan</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Nama Iklan</th>
+          <th>Periode</th>
+          <th>Status</th>
+          <th class="r">Dilihat</th>
+          <th class="r">Klik</th>
+          <th class="r">CTR</th>
+          <th class="r">ATC</th>
+          <th class="r">Terjual</th>
+          <th class="r">Pesanan</th>
+          <th class="r">Omzet</th>
+          <th class="r">Biaya</th>
+          <th class="r">ROAS</th>
+          <th>ACOS</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <!-- Nara Prayer Set -->
+        <tr>
+          <td>
+            <div class="prod-name">Nara Prayer Set [4]</div>
+            <div class="prod-sub">Mukena Travel Mini Pouch · Rp 60rb/hari · Target 6,3</div>
+            <div class="alert-tag alert-amber">⚠ ROAS turun dari 6,49x; biaya +55%, omzet −23%</div>
+          </td>
+          <td class="mono" style="color:var(--ink3);font-size:11px">20 Nov – 19 Des</td>
+          <td><span class="badge bg-ink">Berakhir</span></td>
+          <td class="r mono">42,5k</td>
+          <td class="r mono">1,5k</td>
+          <td class="r mono">3,63%</td>
+          <td class="r mono">107</td>
+          <td class="r mono">24</td>
+          <td class="r mono">23</td>
+          <td class="r mono" style="white-space:nowrap">Rp 3.735.200</td>
+          <td class="r mono" style="white-space:nowrap">Rp 1.155.844</td>
+          <td class="r"><span class="roas roas-3">3,23x</span></td>
+          <td>
+            <div class="acos-wrap">
+              <div class="acos-bg"><div class="acos-fill acos-warn" style="width:31%"></div></div>
+              <span class="acos-val warn">30,94%</span>
+            </div>
+          </td>
+        </tr>
+
+        <!-- Laiqa Khiban -->
+        <tr>
+          <td>
+            <div class="prod-name">Laiqa Khiban [2]</div>
+            <div class="prod-sub">Khimar Bandana Airy Feel Spandex · Rp 25rb/hari · Target 6,3</div>
+            <div class="alert-tag alert-amber">⚠ ROAS turun dari 12,01x; biaya +62,5%, omzet −23,7%</div>
+          </td>
+          <td class="mono" style="color:var(--ink3);font-size:11px">20 Nov – 19 Des</td>
+          <td><span class="badge bg-ink">Berakhir</span></td>
+          <td class="r mono">17k</td>
+          <td class="r mono">912</td>
+          <td class="r mono">5,38%</td>
+          <td class="r mono">86</td>
+          <td class="r mono">22</td>
+          <td class="r mono">17</td>
+          <td class="r mono" style="white-space:nowrap">Rp 3.395.250</td>
+          <td class="r mono" style="white-space:nowrap">Rp 601.750</td>
+          <td class="r"><span class="roas roas-5">5,64x</span></td>
+          <td>
+            <div class="acos-wrap">
+              <div class="acos-bg"><div class="acos-fill acos-good" style="width:18%"></div></div>
+              <span class="acos-val">17,72%</span>
+            </div>
+          </td>
+        </tr>
+
+        <!-- NALA ACTIVE SHORT -->
+        <tr>
+          <td>
+            <div class="prod-name">NALA ACTIVE SHORT Bergo [3]</div>
+            <div class="prod-sub">Hijab Instant | Tencel · Rp 25rb/hari · Target 7,0</div>
+            <div class="alert-tag alert-green">✅ ROAS 2,21x → 7,90x; 22 unit dari 8 pesanan</div>
+          </td>
+          <td class="mono" style="color:var(--ink3);font-size:11px">26 Nov – 12 Des</td>
+          <td><span class="badge bg-ink">Berakhir</span></td>
+          <td class="r mono">6,4k</td>
+          <td class="r mono">331</td>
+          <td class="r mono">5,19%</td>
+          <td class="r mono">24</td>
+          <td class="r mono">22</td>
+          <td class="r mono">8</td>
+          <td class="r mono" style="white-space:nowrap">Rp 3.077.750</td>
+          <td class="r mono" style="white-space:nowrap">Rp 389.393</td>
+          <td class="r"><span class="roas roas-5">7,90x</span></td>
+          <td>
+            <div class="acos-wrap">
+              <div class="acos-bg"><div class="acos-fill acos-good" style="width:13%"></div></div>
+              <span class="acos-val">12,65%</span>
+            </div>
+          </td>
+        </tr>
+
+        <!-- NAIRA MEDIUM -->
+        <tr>
+          <td>
+            <div class="prod-name">NAIRA MEDIUM Bergo [2]</div>
+            <div class="prod-sub">Hijab Instant | Tencel · Rp 25rb/hari · Target 6,5</div>
+            <div class="alert-tag alert-blue">ℹ ROAS Langsung 2,25x · jalan 14 hari, 4 pesanan</div>
+          </td>
+          <td class="mono" style="color:var(--ink3);font-size:11px">24 Nov – 7 Des</td>
+          <td><span class="badge bg-ink">Berakhir</span></td>
+          <td class="r mono">3,6k</td>
+          <td class="r mono">192</td>
+          <td class="r mono">5,41%</td>
+          <td class="r mono">10</td>
+          <td class="r mono">4</td>
+          <td class="r mono">4</td>
+          <td class="r mono" style="white-space:nowrap">Rp 680.200</td>
+          <td class="r mono" style="white-space:nowrap">Rp 230.494</td>
+          <td class="r"><span class="roas roas-1">2,95x</span></td>
+          <td>
+            <div class="acos-wrap">
+              <div class="acos-bg"><div class="acos-fill acos-warn" style="width:34%"></div></div>
+              <span class="acos-val warn">33,89%</span>
+            </div>
+          </td>
+        </tr>
+
+        <!-- CALLA -->
+        <tr>
+          <td>
+            <div class="prod-name">CALLA Instant Segitiga [3]</div>
+            <div class="prod-sub">Hijab Instant | Tencel · Rp 25rb/hari · Target 6,3</div>
+            <div class="alert-tag alert-red">⛔ ACOS 69,85% — 314 klik, 3 pesanan</div>
+          </td>
+          <td class="mono" style="color:var(--ink3);font-size:11px">26 Nov – 12 Des</td>
+          <td><span class="badge bg-ink">Berakhir</span></td>
+          <td class="r mono">6,4k</td>
+          <td class="r mono">314</td>
+          <td class="r mono">4,90%</td>
+          <td class="r mono">20</td>
+          <td class="r mono">3</td>
+          <td class="r mono">3</td>
+          <td class="r mono" style="white-space:nowrap">Rp 501.200</td>
+          <td class="r mono" style="white-space:nowrap">Rp 350.067</td>
+          <td class="r"><span class="roas roas-1">1,43x</span></td>
+          <td>
+            <div class="acos-wrap">
+              <div class="acos-bg"><div class="acos-fill acos-bad" style="width:70%"></div></div>
+              <span class="acos-val bad">69,85%</span>
+            </div>
+          </td>
+        </tr>
+
+        <!-- Total -->
+        <tr class="total-row">
+          <td colspan="3">Total Keseluruhan</td>
+          <td class="r mono">75,8k</td>
+          <td class="r mono">3,3k</td>
+          <td class="r mono">4,34%</td>
+          <td class="r mono">247</td>
+          <td class="r mono">75</td>
+          <td class="r mono">51</td>
+          <td class="r mono" style="white-space:nowrap">Rp 11.389.600</td>
+          <td class="r mono" style="white-space:nowrap">Rp 2.727.548</td>
+          <td class="r"><span class="roas roas-3">4,18x</span></td>
+          <td><span style="font-size:11px;color:var(--blue);font-weight:500">~23,95%</span></td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+  <div class="data-note">
+    Sumber angka periode ini adalah tabel Daftar Iklan Produk di dashboard Iklan Shopee (rentang 20/11–19/12/2026), bukan file CSV unduhan — karena itu Dilihat dan Klik per iklan tampil dalam format ringkas (mis. 42,5k) dan total Dilihat/Klik/CTR/Pesanan memakai kartu ringkasan dashboard. Cek silang: Biaya (Rp 2.727.548), Penjualan (Rp 11.389.600), Produk Terjual (75), Tambah ke Keranjang (247) dan ROAS (4,18) <strong>cocok persis</strong> antara jumlah per iklan dan kartu dashboard. Selisih kecil seperti periode-periode sebelumnya ada di Pesanan/Konversi: jumlah per iklan 55 vs kartu dashboard 51 (kolom Pesanan di tabel memakai 55; CPO di KPI memakai 51). Kolom "Omzet" adalah penjualan atribusi luas; Penjualan dari Iklan Langsung (direct-only) sebesar Rp 10.406.800 → ROAS Langsung 3,82x, ACOS Langsung 26,21%. Persentase kontribusi iklan terhadap total penjualan toko belum bisa dihitung karena data total penjualan toko tidak ada di halaman iklan.
+  </div>
+
+  <!-- INSIGHTS -->
+  <p class="section-eyebrow">Analisis &amp; Insight</p>
+  <div class="insight-grid">
+
+    <div class="insight-card green">
+      <div class="insight-eyebrow good">Performer Terbaik</div>
+      <div class="insight-title">NALA ACTIVE SHORT Bergo — ROAS 7,90x, naik dari 2,21x</div>
+      <div class="insight-body">Dengan hanya <strong>14,3% biaya</strong> (Rp 389.393), iklan ini menyumbang <strong>27,0% penjualan</strong> (Rp 3.077.750). ACOS <strong>12,65%</strong> dan ROAS Langsung <strong>7,51x</strong> — hampir semua closing langsung. Terjual 22 unit dari 8 pesanan (rata-rata ±2,75 unit/pesanan) dan ROAS-nya melewati Target 7,0. Catatan: jalan 17 hari (26 Nov–12 Des), sudah melewati learning phase, jadi sinyalnya cukup solid — berbeda dengan run 6 hari di Okt–Nov (2,21x, 1 pesanan).</div>
+    </div>
+
+    <div class="insight-card amber">
+      <div class="insight-eyebrow warn">Perlu Diperhatikan</div>
+      <div class="insight-title">Laiqa Khiban — masih sehat (5,64x), tapi belanja naik, omzet turun</div>
+      <div class="insight-body">ROAS turun dari <strong>12,01x ke 5,64x</strong> (−53%). Biaya naik <strong>+62,5%</strong> ke Rp 601.750 sementara penjualan turun <strong>−23,7%</strong> ke Rp 3.395.250. Periode lalu iklan ini hanya menyerap ±55% modal harian dengan Target 7,0; sekarang Target 6,3 — kemungkinan tayang lebih lepas (hipotesis, belum diuji): klik naik ke 912 (+36,5%) tapi efisiensi turun. ACOS <strong>17,72%</strong> masih di zona hijau dan ROAS Langsung 5,06x, jadi ini normalisasi dari angka luar biasa, bukan kegagalan.</div>
+    </div>
+
+    <div class="insight-card amber">
+      <div class="insight-eyebrow warn">Perlu Diperhatikan</div>
+      <div class="insight-title">Nara Prayer Set [4] — kontributor omzet terbesar, tapi efisiensi anjlok</div>
+      <div class="insight-body">ROAS <strong>6,49x → 3,23x</strong> (−50,3%): biaya naik <strong>+55%</strong> ke Rp 1.155.844, penjualan turun <strong>−23%</strong> ke Rp 3.735.200. Modal harian dinaikkan dari Rp 40rb ke <strong>Rp 60rb</strong> dan ACOS naik ke <strong>30,94%</strong> (zona kuning). Tayangan melonjak ke 42,5k (+133,5%) dan Tambah ke Keranjang 107 (+94,5%), tetapi hanya 23 pesanan dari ±1,5k klik (±1,5%) — traffic naik, konversi tidak ikut. ROAS Langsung hanya 2,96x. Masih penyumbang 32,8% penjualan iklan, tetapi 42,4% biaya.</div>
+    </div>
+
+    <div class="insight-card red">
+      <div class="insight-eyebrow bad">Masalah Serius</div>
+      <div class="insight-title">CALLA Instant Segitiga [3] — ACOS 69,85%, biaya Rp 350rb untuk 3 pesanan</div>
+      <div class="insight-body">ROAS <strong>1,43x</strong> (turun dari 2,51x di Okt–Nov), 314 klik tapi cuma <strong>3 pesanan</strong> dan Rp 501.200 omzet. Semua penjualan adalah closing langsung (ROAS Langsung 1,43x = ROAS total), jadi tidak ada efek assisted yang menolong. 20 produk masuk keranjang namun hanya 3 yang jadi — indikasi hambatan di harga, varian, atau ulasan listing.</div>
+    </div>
+
+    <div class="insight-card blue full">
+      <div class="insight-eyebrow info">Observasi Netral</div>
+      <div class="insight-title">NAIRA MEDIUM Bergo [2] — membaik dari 1,91x ke 2,95x, tapi sampel kecil</div>
+      <div class="insight-body">ROAS <strong>2,95x</strong>, ACOS <strong>33,89%</strong>, 4 pesanan dalam 14 hari (24 Nov–7 Des) dengan Rp 230.494. Lebih baik dari run sebelumnya (6 hari, 1,91x) tetapi ROAS Langsung hanya <strong>2,25x</strong>. Masih di bawah target 6,5 dan 4 pesanan belum cukup untuk menyimpulkan.</div>
+    </div>
+
+  </div>
+
+  <!-- REKOMENDASI -->
+  <p class="section-eyebrow">Rekomendasi Periode Berikutnya</p>
+  <div class="rec-list">
+    <div class="rec-item">
+      <div class="rec-num">1</div>
+      <div class="rec-text"><strong>Status saat laporan dibuat (21 Des): 0 iklan aktif.</strong> Semua 5 iklan periode ini berstatus Berakhir; Nara [4] dan Laiqa [2] berakhir 20 Des. Saldo iklan tersisa <strong>Rp 720.792</strong>. Tanpa reaktivasi, tidak ada tayangan iklan — putuskan iklan mana yang dilanjutkan (rekomendasi di poin 2–4).</div>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num">2</div>
+      <div class="rec-text"><strong>Prioritaskan reaktivasi NALA ACTIVE SHORT Bergo — Custom ROAS, Rp 25rb/hari, Target 7,0 (sama).</strong> ROAS 7,90x selama 17 hari dengan ACOS 12,65%. Naikkan modal bertahap (Rp 25rb → Rp 30rb, jangan lebih dari 1–2 perubahan/hari) hanya jika tayangan tidak terserap penuh; beri learning phase minimal 7 hari tanpa diutak-atik.</div>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num">3</div>
+      <div class="rec-text"><strong>Lanjutkan Laiqa Khiban [2] dengan Rp 25rb/hari; turunkan modal Nara Prayer Set dari Rp 60rb ke ±Rp 30rb/hari.</strong> Laiqa masih ACOS 17,72%. Nara menunjukkan skala yang tidak efisien (biaya +55%, omzet −23%, ACOS 30,94%) — kembalikan ke kisaran modal yang dulu menghasilkan 6,49x dan cek listing (foto, harga, ulasan) karena konversi klik→pesanan hanya ±1,5%. Target ROAS ikut rekomendasi sistem (±20% per perubahan).</div>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num">4</div>
+      <div class="rec-text"><strong>Jangan reaktivasi CALLA Instant Segitiga [3]</strong> (ROAS 1,43x, ACOS 69,85%) sebelum audit listing — 20 ATC tetapi hanya 3 pesanan. <strong>NAIRA MEDIUM [2]</strong>: tahan dulu; jika diuji lagi, pakai Rp 25rb/hari minimal 14 hari dan hentikan bila ACOS tetap &gt;30% di akhir run.</div>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num">5</div>
+      <div class="rec-text"><strong>Disiplin budget Rp 2,5 jt: total modal harian iklan aktif maksimal ±Rp 80rb/hari.</strong> Contoh alokasi: NALA Rp 25rb + Laiqa Rp 25rb + Nara Rp 30rb = Rp 80rb/hari (≈Rp 2,48 jt/31 hari). Periode ini overspend Rp 227.548 — cek di Seller Centre kenapa belanja harian bisa melebihi total modal harian (dugaan: lima iklan tayang bersamaan pada 26 Nov–7 Des; belum diverifikasi).</div>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num">6</div>
+      <div class="rec-text"><strong>Pantau ROAS gabungan; tanpa iklan boros, targetnya ≥4,5x.</strong> Tiga iklan utama (Nara, Laiqa, NALA) bila dihitung sendiri menghasilkan ROAS gabungan 4,75x (Rp 10.208.200 / Rp 2.146.987), sedangkan CALLA + NAIRA MEDIUM hanya 2,03x. Patokan periode berikutnya: ROAS keseluruhan ≥4,5x dan ACOS &lt;22%.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Laporan dibuat: 21 Desember 2026</span>
+    <span>wearmodesti · Shopee Indonesia · Data: Dashboard Iklan Shopee (Seller Centre)</span>
+  </div>
+
+</div>
+</body>
+</html>
